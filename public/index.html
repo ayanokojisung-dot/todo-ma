@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma Liste de Tâches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Ma Liste de Tâches</h1>
+    <div class="ajout">
+      <input id="titre" type="text" placeholder="Nouvelle tâche…" maxlength="100">
+      <button id="btn-ajouter">Ajouter</button>
+    </div>
+    <p id="message" role="status"></p>
+    <ul id="liste"></ul>
+    <p class="compteur"><span id="total">0</span> tâche(s)</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
