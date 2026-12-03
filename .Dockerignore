@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+.env
+*.log
+tests
+README.md
+Dockerfile
+.dockerignore
